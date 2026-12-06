@@ -1,0 +1,123 @@
+[
+  {
+    "title": "About the language",
+    "paragraphs": [
+      "Erene has 17 pronouns, 34 letters and 17 enunciators, also called specifiers. It has 17 prepositions and 51 formulas.",
+      "By design there are 17^17 verbs, each with 17^17 conjugations, and 17^17 adjectives, nouns and adverbs. There are also 345,765 foreign words and 17×17 religious words.",
+      "The official dictionary runs to at least 2,557 toms of 1,559 pages each.",
+      "Specifiers work much like thesmo forms but have their own job: they show rank, context and tone, whether a thought is finished, whether a sentence is a question or a statement, the rank and status of the one speaking, and whether a statement is general or rhetorical.",
+      "Many words cannot be translated. Where English has no equivalent, I give a Russian gloss and keep it in brackets."
+    ]
+  },
+  {
+    "title": "The alphabet",
+    "paragraphs": [
+      "Erene has 34 letters. Three are long vowels: alhaamena is long a (ā), edimeeil is long e (ē) and omilion is long o (ō). The letter ciel serves for both c and k, and kiel for k. The letter ueil is [u]. Erene is written left to right, and the five digraphs kh, ds, sd, sg and vs are each one letter in the script."
+    ]
+  },
+  {
+    "title": "Specifier signs",
+    "paragraphs": [
+      "The 17 specifier signs are amara, ihsiel, raluehar, imridi, imsidi, emla, erza, elhat, elin, elmar, rtaell, miern, ehless, asmar, ules, rilet and elrah. Imridi marks a royal female addressee and imsidi a royal male addressee. Emla is rising intonation and erza falling intonation. Elmar marks a literal statement, rtaell a question, miern an exclamation, ehless a comma, asmar a colon, ules an ellipsis and elrah the official register. Raluehar is also the single glyph for the name Ralu."
+    ]
+  },
+  {
+    "title": "Gender and word types",
+    "paragraphs": [
+      "Nouns in -a and -ia are feminine. Nouns in -o and -io are masculine. Nouns in -e and -ie are gender-neutral. Nouns in -er are agentive, and nouns in -esse are verbal nouns.",
+      "Beyond the vowel endings, nouns can also end in a consonant, and verbs end in a consonant or in -e. The suffix -el marks adverbs and the possession of the third person (the English ’s), and -iel marks adjectives. Nationality adjectives take -iel: Rusiel (Russian), Americaniel (American), Nihoniel (Japanese)."
+    ]
+  },
+  {
+    "title": "Possession",
+    "paragraphs": [
+      "The suffix -el is both the adverbial ending and the possessive ending. Arthur’s is Arturioel."
+    ]
+  },
+  {
+    "title": "Compounding",
+    "paragraphs": [
+      "If a word ends in a syllable that can be appended, it takes the next word directly: ture (you are) and renu (two) give turenu, “you two are”. In compounds, when the first element ends in two vowels, one vowel is dropped before the join. When it ends in one vowel or a consonant, the next element can be placed directly on it, although in some cases the vowel is dropped too. Examples: cvoto (stone) and defdilia (inscription) give cvotodefdilia, “stone inscription”; jaletio (share) and fertarer (holder) give jaletiofertarer, “shareholder”."
+    ]
+  },
+  {
+    "title": "Arithmetic",
+    "paragraphs": [
+      "The operators are words: ekerel (plus), iolerel (minus), eryupel (times), urel (divided by) and sawet (equals). So delmeau ekerel elmet sawet Ralu is 7 + 10 = 17, and renu eryupel renu sawet femu is 2 × 2 = 4. Anaresse mer X sawet emu says that the derivative with respect to X equals one."
+    ]
+  },
+  {
+    "title": "Colloquial Erene",
+    "paragraphs": [
+      "Some words belong to the colloquial register, for example boplomleniehslietio, “a self-enclosing nothingness”, and the interjection eqwralmue, “oh my Ralu”. Vercoda (damn) and martewa (fuck) are strong words, and martewate (fuck you) adds the object suffix -te."
+    ]
+  },
+  {
+    "title": "Erene belongs to everyone",
+    "paragraphs": [
+      "Erene belongs to no individual, institution, government or corporation. It is a common means of human expression, freely available to all who wish to learn, speak, write, teach and develop it. No person shall claim exclusive ownership over the language itself. Original literary, artistic, scholarly and other creative works expressed in Erene remain subject to the intellectual-property rights that apply to those works."
+    ]
+  },
+  {
+    "title": "Verbs: forms built from the infinitive",
+    "paragraphs": [
+      "Verbs are listed in the infinitive, shown as “to x” in this dictionary.",
+      "Infinitive + te, keeping the final e: a command, a more directional form.",
+      "Infinitive + te, dropping the final e (unless it is a marqwe verb): the past tense.",
+      "Infinitive + subject suffix: pronoun and verb in one word. For example askame + ue gives askamue, “I happen”.",
+      "Infinitive + te + subject suffix: the past tense with a pronoun. Infinitive + te + urdiame + subject suffix: the past continuous.",
+      "Infinitive + subject suffix + te: here te acts as the object form of ture (you are).",
+      "Modal + subject suffix + infinitive + object form.",
+      "Infinitive + esse: a noun. Infinitive + urdiame: a gerund."
+    ]
+  },
+  {
+    "title": "Subject suffixes",
+    "paragraphs": [
+      "-ue I, -tre you, -siel he, -diel she, -ewe they, -uye we. For example askamue, askamtre, askamsiel, askamdiel, askamewe, askamuye.",
+      "The verb valor, “to speak”: valorue (I speak), valortre (you speak). High-register forms: valorteqwe (you, plural), valorste (they), valorielle (she), valoribno (he), valorwes (it).",
+      "In a question, is- goes before the verb: isprentre (can you), islazemltre (do you need), ismesmanibno (does he love). The word order is flexible, and a literal version adds lores."
+    ]
+  },
+  {
+    "title": "Word endings and prefixes",
+    "paragraphs": [
+      "Nouns end in -a, -o, -io or -ia. Verbs end in -e. Adverbs end in -el, adjectives in -iel, and agent nouns, a person who does the thing, in -er.",
+      "The Efletamio family shows all five: efletamio (digital minimalism), efletame (to practice it), efletamiel (digitally minimalist), efletamel (in a digitally minimalist manner), efletamer (a practitioner).",
+      "-en makes a countable noun plural. -esse builds a noun. -urdiame builds a gerund.",
+      "Prefixes: al- means some-, el- means any-, nieh- means no-. So alkuniel is someone, elkuniel anyone and niehlkuniel no one; alkutiel is something, elkutiel anything and niehlkutiel nothing."
+    ]
+  },
+  {
+    "title": "Ending particles and rhetofiers",
+    "paragraphs": [
+      "Melar, melas, melhar, meljar, dasdaemos and esmahire are all rhetofiers.",
+      "Avlass, vlass, vless, mlass, erlass, amlass and ahlu are all ending particles.",
+      "Melas ahlu avlass is the absolute construction, meaning “at all”. The form alsaette melas ahlu avlass means “at all” as a total, because alsaet means “all”.",
+      "The ending -ette appears in alzamette, “a little bit”, from alzam (small). Adding alzamette to a sentence keeps its meaning but lowers the intensity, or gives an almost negative effect."
+    ]
+  },
+  {
+    "title": "Thesmo forms",
+    "paragraphs": [
+      "Thesmo forms are more like impliers: they tell the gender and rank of the person addressed, and the register or topic. They can appear as any part of speech.",
+      "Plain thesmo marks a nominal sentence. Thesme marks a verbal one, with the final e dropped. Thesmel marks an adverbial one and thesmi a propositional one. A propositional sentence need not contain prepositions. Thesmimosi gives the whole sentence a neutral, official character.",
+      "Addressee, low register: thesmidiel (female), thesmisiel (male). High register: thesmielle (female), thesmibno (male).",
+      "Adding the speaker, the addressant, gives forms such as thesmibnoelle (high-register male to high-register female) and thesmibnodiel (high-register male to low-register female). The full set is in the dictionary under Grammar."
+    ]
+  },
+  {
+    "title": "Numbers",
+    "paragraphs": [
+      "One to ten are emu, renu, semu, femu, emmu, sapu, delmeau, omu, nemu, elmet. Eleven to nineteen are irregular, and seventeen is Ralu, the sacred number.",
+      "The tens are renmlet, semlet, femlet, emlet, saplet, delmet, omlet and nemlet. From 21 to 99 the tens word comes before the units word: renmlet emu is 21. One hundred is hort.",
+      "Large numbers: enghenrio (1,000), opliomuliado (million), opliomuriamio (billion), opliomudiamrio (trillion)."
+    ]
+  },
+  {
+    "title": "Spelling note",
+    "paragraphs": [
+      "The j in bajo is pronounced as in Spanish."
+    ]
+  }
+]

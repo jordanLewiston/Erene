@@ -1,0 +1,35 @@
+{
+  "wordCategories": [
+    "Basic vocabulary",
+    "Grammar",
+    "People and family",
+    "Body and medicine",
+    "Emotions and philosophy",
+    "Religion and royalty",
+    "Government, law and society",
+    "Work, business and money",
+    "Military and war",
+    "Nature and the universe",
+    "Animals and plants",
+    "Food and drink",
+    "Household and objects",
+    "Technology and computing",
+    "Places, buildings and travel",
+    "Arts and music",
+    "Colors, shapes and mathematics",
+    "Numbers and calendar",
+    "Units and science",
+    "Chemical elements",
+    "Euredius: world and culture",
+    "Names and history",
+    "Games",
+    "Verbs and actions",
+    "Insults and vulgar words"
+  ],
+  "textGroups": [
+    "Phrases and sentences",
+    "Passages",
+    "Songs and lyrics",
+    "Books of Hanor"
+  ]
+}
