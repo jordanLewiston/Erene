@@ -1658,5 +1658,10 @@
   {"word": "Zimdia", "meaning": "molybdenum", "category": "Chemical elements"},
   {"word": "Zimia", "meaning": "niobium", "category": "Chemical elements"},
   {"word": "Zola", "meaning": "nickel", "category": "Chemical elements"},
-  {"word": "Zosp", "meaning": "weak vulgar word related to “fuck”", "category": "Insults and vulgar words", "note": "No direct translation; grouped by the speaker."}
+  {"word": "Zosp", "meaning": "weak vulgar word related to “fuck”", "category": "Insults and vulgar words", "note": "No direct translation; grouped by the speaker."},
+  {"word": "Cxawerla", "meaning": "ballet", "category": "Arts and music"},
+  {"word": "Zarlio", "meaning": "art", "category": "Arts and music"},
+  {"word": "Gerlassimona", "meaning": "self imposing endless inner winter", "category": "Emotions and philosophy"},
+  {"word": "ula", "meaning": "mail", "category":"Household and objects"},
+  {"word": "ule", "meaning": "to mail", "category":"Verbs and actions"}
 ]
